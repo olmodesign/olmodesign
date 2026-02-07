@@ -28,6 +28,14 @@
   --color-text-muted: var(--foreground-muted);
   --color-error: #ef4444;
 
+  /* Dashboard (tema oscuro) */
+  --dashboard-background: #0f172a;
+  --dashboard-foreground: #f8fafc;
+  --dashboard-foreground-muted: #94a3b8;
+  --sidebar-background: #1e293b;
+  --sidebar-foreground: #f8fafc;
+  --sidebar-foreground-muted: #64748b;
+
   /* Espaciado */
   --space-xs: 0.25rem;
   --space-sm: 0.5rem;
