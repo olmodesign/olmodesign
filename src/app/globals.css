@@ -17,9 +17,9 @@
   --magenta-light: #f06292;
 
   /* Colores del sistema */
-  --background: var(--navy-dark);
-  --foreground: #f8fafc;
-  --foreground-muted: #94a3b8;
+  --background: #ffffff;
+  --foreground: var(--navy);
+  --foreground-muted: #64748b;
 
   /* Colores semánticos */
   --color-primary: var(--navy);
@@ -119,8 +119,8 @@ body {
 .input-field {
   width: 100%;
   padding: 0.75rem 1rem;
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
   border-radius: var(--radius-md);
   color: var(--foreground);
   font-size: 1rem;

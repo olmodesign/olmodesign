@@ -4,7 +4,7 @@ export default function PublicLayout({
   children: React.ReactNode;
 }) {
   return (
-    <div className="min-h-screen bg-[var(--navy-dark)]">
+    <div className="min-h-screen bg-[var(--background)]">
       {children}
     </div>
   );
