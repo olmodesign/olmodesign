@@ -22,10 +22,10 @@ export default async function DashboardLayout({
       {/* Header */}
       <header className="fixed top-0 left-0 right-0 h-16 bg-[var(--sidebar-background)] border-b border-white/10 z-30">
         <div className="flex items-center justify-between h-full px-4 lg:pl-[276px]">
-          {/* Logo */}
+          {/* Logo (versión blanca para fondo oscuro) */}
           <div className="flex items-center">
             <Image
-              src="/LOGO-OLMODESIGN.png"
+              src="/LOGO-OLMODESIGN-w.png"
               alt="OlmoDesign"
               width={100}
               height={25}
