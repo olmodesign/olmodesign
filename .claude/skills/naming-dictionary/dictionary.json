@@ -1,0 +1,122 @@
+{
+  "entities": {
+    "portfolio_item": {
+      "prisma_model": "PortfolioItem",
+      "table": "portfolio_items",
+      "class": "PortfolioItem",
+      "route": "/api/v1/portfolio-items",
+      "fk": "portfolioItemId",
+      "fk_db": "portfolio_item_id",
+      "description": "Proyecto o trabajo mostrado en el portfolio público de la landing",
+      "module": "public",
+      "synonyms_prohibited": ["portfolio", "work", "case_study", "proyecto", "trabajo", "caso"]
+    },
+    "contact_request": {
+      "prisma_model": "ContactRequest",
+      "table": "contact_requests",
+      "class": "ContactRequest",
+      "route": "/api/v1/contact-requests",
+      "fk": "contactRequestId",
+      "fk_db": "contact_request_id",
+      "description": "Mensaje enviado desde el formulario de contacto de la landing",
+      "module": "public",
+      "synonyms_prohibited": ["message", "inquiry", "lead", "contact", "mensaje", "consulta", "contacto"]
+    },
+    "customer": {
+      "prisma_model": "Customer",
+      "table": "customers",
+      "class": "Customer",
+      "route": "/api/v1/customers",
+      "fk": "customerId",
+      "fk_db": "customer_id",
+      "description": "Cliente gestionado desde el panel privado",
+      "module": "clients",
+      "synonyms_prohibited": ["client", "buyer", "user", "cliente", "comprador", "usuario"]
+    },
+    "project": {
+      "prisma_model": "Project",
+      "table": "projects",
+      "class": "Project",
+      "route": "/api/v1/projects",
+      "fk": "projectId",
+      "fk_db": "project_id",
+      "description": "Proyecto de cliente gestionado desde el panel privado",
+      "module": "clients",
+      "synonyms_prohibited": ["job", "task", "assignment", "trabajo", "tarea", "encargo"]
+    },
+    "tool_module": {
+      "prisma_model": "ToolModule",
+      "table": "tool_modules",
+      "class": "ToolModule",
+      "route": "/api/v1/tool-modules",
+      "fk": "toolModuleId",
+      "fk_db": "tool_module_id",
+      "description": "Módulo de herramienta registrado en el panel (nombre, slug, estado activo/inactivo)",
+      "module": "tools-core",
+      "synonyms_prohibited": ["tool", "plugin", "extension", "herramienta", "modulo", "complemento"]
+    },
+    "snippet": {
+      "prisma_model": "Snippet",
+      "table": "snippets",
+      "class": "Snippet",
+      "route": "/api/v1/snippets",
+      "fk": "snippetId",
+      "fk_db": "snippet_id",
+      "description": "Fragmento de código reutilizable, plantilla o utilidad",
+      "module": "tools-core",
+      "synonyms_prohibited": ["code", "template", "fragment", "codigo", "plantilla", "fragmento"]
+    },
+    "note": {
+      "prisma_model": "Note",
+      "table": "notes",
+      "class": "Note",
+      "route": "/api/v1/notes",
+      "fk": "noteId",
+      "fk_db": "note_id",
+      "description": "Nota o documentación asociada a un proyecto o independiente",
+      "module": "tools-core",
+      "synonyms_prohibited": ["doc", "document", "memo", "nota", "documento", "apunte"]
+    },
+    "agent_config": {
+      "prisma_model": "AgentConfig",
+      "table": "agent_configs",
+      "class": "AgentConfig",
+      "route": "/api/v1/agent-configs",
+      "fk": "agentConfigId",
+      "fk_db": "agent_config_id",
+      "description": "Configuración de agente generada desde el módulo Agent Builder",
+      "module": "agent-builder",
+      "synonyms_prohibited": ["agent", "config", "setup", "agente", "configuracion"]
+    },
+    "file_conversion": {
+      "prisma_model": "FileConversion",
+      "table": "file_conversions",
+      "class": "FileConversion",
+      "route": "/api/v1/file-conversions",
+      "fk": "fileConversionId",
+      "fk_db": "file_conversion_id",
+      "description": "Registro de conversión de archivo (PDF combiner, Excel converter, etc.)",
+      "module": "file-tools",
+      "synonyms_prohibited": ["conversion", "transform", "file", "conversion", "archivo", "transformacion"]
+    },
+    "deployment_log": {
+      "prisma_model": "DeploymentLog",
+      "table": "deployment_logs",
+      "class": "DeploymentLog",
+      "route": "/api/v1/deployment-logs",
+      "fk": "deploymentLogId",
+      "fk_db": "deployment_log_id",
+      "description": "Log de despliegue de proyecto",
+      "module": "devops",
+      "synonyms_prohibited": ["deploy", "release", "log", "despliegue", "lanzamiento"]
+    }
+  },
+  "common_fields": {
+    "pk": "String @id @default(uuid())",
+    "pk_db_type": "UUID",
+    "timestamps": ["createdAt @map(\"created_at\")", "updatedAt @map(\"updated_at\")"],
+    "soft_delete": "deletedAt DateTime? @map(\"deleted_at\")",
+    "amount_pattern": "Decimal @db.Decimal(12, 2)",
+    "status_pattern": "String (usar enum de Prisma)"
+  }
+}
